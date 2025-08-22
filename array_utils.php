@@ -105,4 +105,54 @@ function arrayToString($array, $separator) {
   echo implode($separator, $array);
   echo "\n";
 }
+
+# --- 3. Demonstrate Function Usage: ---
+
+// Display the results of common elements between two input arrays.
+$commonElements = findCommonElements($arrayA, $arrayB);
+print_r($commonElements);
+echo "\n";
+
+// Display the unqiue results in the array order.
+print_r(removeDuplicates($arrayA));
+echo "\n";
+
+// Display the filtered results by integer.
+filterByType($mixedArray, "integer");
+echo "\n";
+
+// Display the filtered results by string.
+filterByType($mixedArray, "string");
+echo "\n";
+
+// Display the filtered results by boolean.
+filterByType($mixedArray, "boolean");
+echo "\n";
+
+// Display error handling for filtering.
+filterByType($mixedArray, "notAType");
+echo "\n";
+
+// Display the results in ascending order.
+$customSortAsc = customSort($arrayA, "asc");
+print_r($customSortAsc);
+echo "\n";
+
+// Display the results in descending order.
+$customSortDesc = customSort($arrayA, "desc");
+print_r($customSortDesc);
+echo "\n";
+
+// Display error handling for custom sorting results.
+$customSortErr = customSort($arrayA, "descending");
+print_r($customSortErr);
+echo "\n";
+
+// Display a string from the elements of the array with a space separator " ".
+arrayToString($arrayA, " ");
+echo "\n";
+
+// Display a string from the elements of the array with a new line escape chatacter separator "\n".
+arrayToString($arrayA, "\n");
+echo "\n";
 ?>
